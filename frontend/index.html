@@ -20,8 +20,72 @@
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <title>UR Academic Resource Hub</title>
+    <noscript>
+   <meta http-equiv="refresh" content="30;url=https://paperhubur.vercel.app/">
+  </noscript>
   </head>
   <body>
+        
+ <div class="update-banner" id="updateBanner" onclick="window.open('https://paperhubur.vercel.app/', '_blank')">
+  <div class="banner-icon">🚀</div>
+  <div class="banner-text">😍 I’ve been working hard! My new site version is finally here — click here to check on!</div>
+ </div>
+    <style>
+  .update-banner {
+    position: fixed;
+    top: 35px;
+    right: 20px;
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    color: white;
+    font-weight: 500;
+    border-radius: 50px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    white-space: nowrap;
+    z-index: 9999;
+    width: 100px;
+  }
+
+  .update-banner:hover {
+    width: 600px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+  }
+
+  .banner-icon {
+    font-size: 1.3em;
+  }
+
+  .banner-text {
+    opacity: 0;
+    font-size: 14px;
+    transition: opacity 0.3s ease;
+  }
+
+  .update-banner:hover .banner-text {
+    opacity: 1;
+  }
+
+  @media (max-width: 600px) {
+    .update-banner{
+      width: 320px;
+      right: 50px;
+      top: 45px;
+    }
+    .banner-text {
+      font-size: 8px;
+      opacity: 1;
+    }
+    .banner-icon {
+      display: none;
+    }
+  }
+</style>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
